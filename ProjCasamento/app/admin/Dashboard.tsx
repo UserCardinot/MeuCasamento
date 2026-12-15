@@ -685,6 +685,14 @@ export default function Dashboard() {
                 <strong className="font-medium text-zinc-700">Presenças</strong> você pode exportar CSV para Excel ou Google Sheets.
               </p>
               <div className="mt-6 flex flex-wrap gap-3">
+                {evento.tema === "mickey" ? (
+                  <a
+                    href="/admin/baixar-convite"
+                    className="rounded-xl border-2 border-black bg-[#FFC400] px-5 py-2.5 text-sm font-semibold text-black shadow-sm transition hover:opacity-95"
+                  >
+                    Baixar convite (PNG / PDF)
+                  </a>
+                ) : null}
                 <button
                   type="button"
                   onClick={() => setTab("convidados")}

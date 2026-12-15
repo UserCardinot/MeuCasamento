@@ -12,6 +12,11 @@ const EVENTOS_INICIAIS: (typeof schema.eventos.$inferInsert)[] = [
     tema: "mickey",
     titulo: "Aniversário de 2 anos do Henry",
     anfitrioes: "Henry",
+    data: "2027-01-07",
+    hora: "18:00",
+    localNome: "Sonhador Festas e Eventos",
+    localEndereco: "R. Pache de Faria, 252-298 - Bairro da São Pedro, Teresópolis - RJ, 25956-260",
+    localCidade: "Teresópolis",
     mensagemConvite: "Venha comemorar comigo o meu aniversário de 2 anos!",
     whatsappTemplate:
       "Oi, {nome}! 🎈\n\nVocê está convidado(a) para o *{titulo}* — {data}.\n\nAbra seu convite aqui:\n{link}",
